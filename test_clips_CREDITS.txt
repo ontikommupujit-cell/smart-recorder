@@ -1,0 +1,19 @@
+test_talk.wav and test_shoutout.wav: two short test recordings for Smart Recorder and the 10-Second Challenge
+(16,000 numbers a second, mono). Made by the Codingal curriculum team on Dec 5, 2026. No real person's voice is used.
+
+test_talk.wav (26.0 s): a voice note with long pauses, a doorbell and knocks
+   1.00 -  6.42 s  speech 1   synthetic voice (Kokoro-82M, Apache-2.0): "Today we are building live captions.
+                               The computer listens and writes down every word I say."
+   8.42 - 11.42 s  doorbell   "Electronic doorbell.ogg" by drb400atx, CC0
+                               https://commons.wikimedia.org/wiki/File:Electronic_doorbell.ogg
+  12.92 - 17.70 s  speech 2   synthetic voice (Kokoro-82M, Apache-2.0): "My favourite subject is science,
+                               and I want to build robots when I grow up."
+  19.20 - 21.00 s  knocks     "Knock on door.wav" by Asud12, CC0  https://commons.wikimedia.org/wiki/File:Knock_on_door.wav
+  22.00 - 25.05 s  speech 3   synthetic voice (Kokoro-82M, Apache-2.0): "How much wood would a woodchuck chuck
+                               if a woodchuck could chuck wood?"
+
+test_shoutout.wav (13.0 s): a practice radio shout-out with pauses
+   0.60 -  5.38 s  speech 1   (the same "My favourite subject..." voice)
+   6.78 - 12.20 s  speech 2   (the same "Today we are building live captions..." voice)
+
+Quiet room hiss (random noise) fills every gap. The times include the short quiet edges of each clip.

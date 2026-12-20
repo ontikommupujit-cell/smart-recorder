@@ -1,0 +1,40 @@
+SMART RECORDER (Codingal AI Expert, Module 6 Lesson 2) - complete program (teacher copy)
+
+What is in this folder
+  smart_recorder.py          the finished program (100 lines)
+  test_talk.wav              a test recording: three sentences with long pauses, a doorbell and knocks (26 s)
+  test_shoutout.wav          a second test recording, used by the assignment (10-Second Challenge)
+  requirements.txt           the packages, for installing by hand if you want to
+  test_clips_CREDITS.txt     where the test sounds come from
+
+How to run it
+  1. Unzip the whole folder. Open a terminal inside it.
+  2. Run:  python smart_recorder.py
+     The first run installs numpy, onnxruntime, opencv-python, soundfile and sounddevice by itself, and downloads the
+     Silero VAD model (1.9 MB) into a new "models" folder next to the program. Internet is needed once; after that it
+     works offline. By hand the packages are:  python -m pip install -r requirements.txt
+  3. A window opens. Allow Python to use the microphone if your computer asks. Talk, stop, talk again.
+  4. No microphone? Run:  python smart_recorder.py --file test_talk.wav
+     Add --test to print what the AI hears about every half second instead of opening a window.
+  5. Press s to save, q to save and quit. The speech-only recording is smart_recording.wav, next to the program
+     (each save replaces the last one). Errors appear in the terminal.
+
+Activity steps
+  Step 1  Meet the model (3 min): run the starter, read the (given) notes A to G, answer: how many numbers are in one
+          frame, how many frames a second, and why does the window say "Waiting for a voice" while you talk?
+  Step 2  TODO 1 (4 min): ask Silero VAD for the speech chance of each frame, and keep its memory.
+  Step 3  TODO 2 (3 min): turn the chance into yes or no with two thresholds, START and STOP.
+  Step 4  TODO 3 (2 min): hold on for 0.2 s through short pauses.
+  Step 5  TODO 4 (3 min): keep the speech frames, plus the 0.2 s before each start.
+  Step 6  Test it (3 min): record yourself with long pauses, play smart_recording.wav, try HOLD = 15 and HOLD = 1.
+
+Teacher check before class
+  python smart_recorder.py --file test_talk.wav --test
+  should print RECORDING from 1.5 s to 6.1 s, 13.3 s to 17.4 s and 22.5 s to 25.1 s, "waiting" during the doorbell
+  (8.4-11.4 s) and the knocks (19.2-21.0 s), and end with:
+  Listened 26.0 s   kept 13.7 s in 5 pieces   removed 12.4 s of silence Saved smart_recording.wav
+
+Model download (MODEL_URL near the top of the program)
+  The model is the shared Module 6 file M6_model_silero_vad.zip (1.9 MB: Silero VAD v5, MIT licence, with its LICENSE
+  and NOTICE). The program downloads it once on the first run. If there is no internet, unzip M6_model_silero_vad.zip next
+  to the program so that models/silero_vad/silero_vad.onnx exists.
